@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "@solana/wallet-adapter-react-ui/styles.css";
+
+* { box-sizing: border-box; }
+
+body {
+  background-color: #080808 !important;
+  color: #e8e8e8 !important;
+  min-height: 100vh;
+}
+
+/* Wallet adapter — prevent black screen takeover */
+.wallet-adapter-modal-overlay {
+  background: rgba(0,0,0,0.8) !important;
+  backdrop-filter: blur(6px) !important;
+}
+.wallet-adapter-modal-wrapper {
+  background: #101010 !important;
+  border: 1px solid #1e1e1e !important;
+  border-radius: 8px !important;
+}
+.wallet-adapter-modal-title {
+  font-family: 'Space Mono', monospace !important;
+  font-size: 0.8rem !important;
+  letter-spacing: 0.1em !important;
+  text-transform: uppercase !important;
+  color: #e8e8e8 !important;
+}
+.wallet-adapter-modal-list li button {
+  font-family: 'Space Mono', monospace !important;
+}
+
+/* Wallet button style */
+.wallet-adapter-button {
+  font-family: 'Space Mono', monospace !important;
+  font-size: 0.75rem !important;
+  background: transparent !important;
+  border: 1px solid #1e1e1e !important;
+  color: #e8e8e8 !important;
+  padding: 0.5rem 1.1rem !important;
+  border-radius: 4px !important;
+  letter-spacing: 0.05em;
+  transition: all 0.15s;
+}
+.wallet-adapter-button:hover:not([disabled]) {
+  border-color: #b9ff4b !important;
+  color: #b9ff4b !important;
+  background: transparent !important;
+}
+.wallet-adapter-button-trigger {
+  background: #b9ff4b !important;
+  color: #000 !important;
+  font-weight: 700 !important;
+  border-color: #b9ff4b !important;
+}
+.wallet-adapter-button-trigger:hover {
+  background: #caff6a !important;
+  color: #000 !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: #080808; }
+::-webkit-scrollbar-thumb { background: #1e1e1e; border-radius: 2px; }
+
+/* Hide number input arrows */
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button { -webkit-appearance: none; }
